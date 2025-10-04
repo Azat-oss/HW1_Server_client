@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="HW1_Server_client/HW1_Server_client.csproj" />
+  <Project Path="RecipeClient/RecipeClient.csproj" />
+  <Project Path="RecipeServer/RecipeServer.csproj" />
+  <Project Path="RecipeShared/RecipeShared.csproj" />
+</Solution>
